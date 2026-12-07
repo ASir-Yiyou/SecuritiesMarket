@@ -1,0 +1,170 @@
+{
+  "config": {
+    "wide_screen_mode": true
+  },
+  "header": {
+    "template": "indigo",
+    "title": {
+      "tag": "plain_text",
+      "content": "【盯盘】Inbox分析 2026-12-07-1339"
+    }
+  },
+  "elements": [
+    {
+      "tag": "div",
+      "text": {
+        "tag": "lark_md",
+        "content": "**买入意见：立场：近期不买。今天的上涨是下跌趋势里的反弹。长期也不适合当作可以拿很多年的核心**\n立场：近期不买。今天的上涨是下跌趋势里的反弹。长期也不适合当作可以拿很多年的核心仓。\n理由：估值已在自身历史极低位，但盈利预期仍在下修，PEG为负。华夏近一年约-43%，近半年周线约-26%。12月7日指数改成50只，长期持有的已不是原来的互联网篮子。10年美债约5%，12月加息25个基点仍是市场基准。\n失效：盈利下修收敛、利率指引转向、并且指数止跌，才把观察改成余钱分批。盈利继续下修或再创新低，继续持有现金。\n（量化锚点：观察等待 — 多周期信号不一致，先看网搜催化与量价确认，再决定是否开仓。）\n\n**近期（含半月）**：今日样本领涨 恒生科技ETF华泰柏瑞 +1.65%｜领跌 恒生科技ETF易方达 +1.12%。 恒生科技ETF华夏: 半月-0.91%/1月-15.49%；恒生科技ETF易方达: 半月+0.22%/1月-15.21%；恒生科技ETF华泰柏瑞: 半月+0.23%/1月-15.54%。近月定性：明显回撤。\n**半年/三年**：恒生科技ETF华夏: 半年-26.10%（明显回撤），近三年n/a（数据不足）；恒生科技ETF易方达: 半年-26.07%（明显回撤），近三年n/a（数据不足）；恒生科技ETF华泰柏瑞: 半年-26.95%（明显回撤），近三年n/a（数据不足）。\n**Skill**：判断：观察，不追今日反弹；长期不能当核心底仓。；没通过的测试：能力圈盖不住扩容后的50只成分；PEG为负，价格低是因为增长预期在下修，不是优点还没被定价吃完。本金在正常年份不受损失这一条不成立。divTtm 1.35也不是高股息蓝筹。"
+      }
+    },
+    {
+      "tag": "hr"
+    },
+    {
+      "tag": "chart",
+      "aspect_ratio": "16:9",
+      "color_theme": "complementary",
+      "chart_spec": {
+        "type": "bar",
+        "data": [
+          {
+            "id": "trend",
+            "values": [
+              {
+                "name": "恒生科技ET-半年",
+                "pct": -26.95
+              },
+              {
+                "name": "恒生科技ET-半年",
+                "pct": -26.1
+              },
+              {
+                "name": "恒生科技ET-半年",
+                "pct": -26.07
+              },
+              {
+                "name": "恒生科技ET-半月",
+                "pct": -0.91
+              },
+              {
+                "name": "恒生科技ET-半月",
+                "pct": 0.22
+              },
+              {
+                "name": "恒生科技ET-半月",
+                "pct": 0.23
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "xField": "pct",
+        "yField": "name",
+        "seriesField": "name",
+        "label": {
+          "visible": true
+        },
+        "legends": {
+          "visible": false
+        },
+        "axes": [
+          {
+            "orient": "bottom",
+            "title": {
+              "visible": true,
+              "text": "区间涨跌%"
+            }
+          },
+          {
+            "orient": "left"
+          }
+        ]
+      }
+    },
+    {
+      "tag": "chart",
+      "aspect_ratio": "16:9",
+      "color_theme": "complementary",
+      "chart_spec": {
+        "type": "bar",
+        "data": [
+          {
+            "id": "day",
+            "values": [
+              {
+                "name": "恒生科技ETF易",
+                "pct": 1.12
+              },
+              {
+                "name": "恒生科技ETF华",
+                "pct": 1.16
+              },
+              {
+                "name": "恒生科技ETF汇",
+                "pct": 1.33
+              },
+              {
+                "name": "恒生科技ETF博",
+                "pct": 1.38
+              },
+              {
+                "name": "恒生科技ETF华",
+                "pct": 1.4
+              },
+              {
+                "name": "恒生科技ETF大",
+                "pct": 1.42
+              },
+              {
+                "name": "恒生科技ETF广",
+                "pct": 1.55
+              },
+              {
+                "name": "恒生科技ETF华",
+                "pct": 1.65
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "xField": "pct",
+        "yField": "name",
+        "seriesField": "name",
+        "label": {
+          "visible": true
+        },
+        "legends": {
+          "visible": false
+        },
+        "axes": [
+          {
+            "orient": "bottom",
+            "title": {
+              "visible": true,
+              "text": "今日涨跌%"
+            }
+          },
+          {
+            "orient": "left"
+          }
+        ]
+      }
+    },
+    {
+      "tag": "div",
+      "text": {
+        "tag": "lark_md",
+        "content": "完整报告路径：`reports/inbox-2026-12-07-1339.md`\n打开/下载（需登录 Cursor）：https://cursor.com/codebase/carle-fish/trade-logic-auto/blob/main/reports/inbox-2026-12-07-1339.md"
+      }
+    },
+    {
+      "tag": "note",
+      "elements": [
+        {
+          "tag": "plain_text",
+          "content": "研究备忘，非投资建议；含走势结论与买入意见；约90秒打包。"
+        }
+      ]
+    }
+  ]
+}
